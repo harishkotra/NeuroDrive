@@ -1,0 +1,6 @@
+{
+  "name": "NeuroDrive AI Simulation",
+  "description": "An autonomous self-driving car simulation using neuroevolution and TensorFlow.js. Watch a population of cars learn to navigate complex tracks through genetic algorithms and neural networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
