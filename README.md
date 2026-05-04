@@ -16,6 +16,14 @@ It combines:
 - Track perturbation tools (user-drawn walls + friction zones)
 - Live neural architecture visualization for the current leader
 
+### Screenshots
+
+<img width="1890" height="1179" alt="neural-drive-1" src="https://github.com/user-attachments/assets/42931110-8b4e-4dfa-b76a-c1aeecb3b8d5" />
+<img width="1890" height="1179" alt="neural-drive-2" src="https://github.com/user-attachments/assets/93e93c84-bd98-4599-8470-8cc0f463dd81" />
+<img width="1890" height="1179" alt="neural-drive-3" src="https://github.com/user-attachments/assets/462279e6-b436-4c56-a0c4-b51086f1dd20" />
+<img width="1890" height="1179" alt="neural-drive-4" src="https://github.com/user-attachments/assets/729ab232-4d2b-47cb-8cf5-569dfdd8d90e" />
+<img width="1890" height="1179" alt="neural-drive-5" src="https://github.com/user-attachments/assets/4bf9e453-1a97-4ce9-b801-3e8dc99ff616" />
+
 ## Tech Stack
 - `React 19` + `TypeScript`
 - `Vite` (frontend build/dev server)
